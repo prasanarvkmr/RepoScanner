@@ -1,0 +1,5 @@
+provider,org,project,repo_name,branch
+azuredevops,https://dev.azure.com/your-org,MyProject,my-api-repo,main
+azuredevops,https://dev.azure.com/your-org,MyProject,my-frontend-repo,main
+github,your-github-org,,some-service,main
+github,your-github-org,,another-service,develop
